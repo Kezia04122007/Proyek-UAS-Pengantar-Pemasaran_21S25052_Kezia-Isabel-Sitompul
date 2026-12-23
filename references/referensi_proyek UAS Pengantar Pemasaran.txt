@@ -1,6 +1,0 @@
-1. Sumber Data Sekunder & Proksi
-- Asosiasi Penyelenggara Jasa Internet Indonesia (APJII). (2024–2025). Survei Penetrasi dan Perilaku Internet Indonesia (rujukan indikator penetrasi internet nasional 80,66% dan perkotaan 85,53% pada 2025).
-- Kementerian Lingkungan Hidup dan Kehutanan (KLHK) / Sistem Informasi Pengelolaan Sampah Nasional (SIPSN). (2024–2025). Data Capaian Kinerja Pengelolaan Sampah (rujukan data timbulan/pengelolaan sampah).
-
-2. Catatan Status Data & Pemodelan Internal (Workbook UAS)
-- Data operasional, proyeksi MAU, estimasi input bulanan, unit ekonomi, dan skenario (Rendah, Dasar, Tinggi) disusun sebagai Simulasi dan Asumsi model analitis perencanaan awal pada workbook Pengantar Pemasaran (bukan publikasi eksternal atau data performa pasar aktual).
